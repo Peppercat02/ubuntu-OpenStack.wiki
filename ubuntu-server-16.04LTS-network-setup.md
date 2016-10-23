@@ -1,0 +1,8 @@
+Welcome to the ubuntu-OpenStack wiki!
+
+<pre>root@servera:~# lsb_release -a
+No LSB modules are available.
+Distributor ID:	Ubuntu
+Description:	Ubuntu 16.04.1 LTS
+Release:	16.04
+Codename:	xenial</pre>
